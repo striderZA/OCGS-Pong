@@ -8,6 +8,15 @@
       "agent": "prototyper"
     }
   },
+  "mcpServers": {
+    "godot": {
+      "command": "npx",
+      "args": ["@coding-solo/godot-mcp"],
+      "env": {
+        "DEBUG": "true"
+      }
+    }
+  },
   "permission": {
     "bash": {
       "git status*": "allow",
